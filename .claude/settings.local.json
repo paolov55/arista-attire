@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(gunzip -c \"C:/Users/Paolo/.claude/projects/c--Users-Paolo-Documents-Projetos-arista-attire/b7172346-6309-468a-8dee-23042bf7ffdc/tool-results/webfetch-1776481769652-gmtbic.bin\")",
+      "Bash(python3 -c ' *)",
+      "Bash(mkdir -p /tmp/design-bundle)",
+      "Bash(tar -xf \"C:/Users/Paolo/.claude/projects/c--Users-Paolo-Documents-Projetos-arista-attire/b7172346-6309-468a-8dee-23042bf7ffdc/tool-results/webfetch-1776481769652-gmtbic.bin\" -C /tmp/design-bundle)",
+      "Read(//tmp/design-bundle/**)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/checkout\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/account\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/login\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/wishlist\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/journal\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/heritage\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/stores\" \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/info/[slug]\")",
+      "Bash(mkdir -p \"c:/Users/Paolo/Documents/Projetos/arista-attire/app/[category]/[slug]\")",
+      "Bash(npm run *)",
+      "Bash(npx next *)"
+    ]
+  }
+}
